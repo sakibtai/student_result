@@ -1,0 +1,150 @@
+<!Doctype html>
+<html>
+	<head>
+		<title>student_marksheet</title>
+	</head>
+	<body bgcolor="lightgray">
+	<center>
+	<h1>Student Marksheet</h1>
+	<table>
+		<tr>
+			<td>
+				Student_name:<input type="text" id="sn">
+			</td>
+			<td>
+				Roll_no:<input type="text" id="rn">
+			</td>
+		</tr>
+	</table>
+	<br><br>
+	<table>
+		<tr>
+			<td>
+				Subject1_mark:<input type="text" id="s1">
+			</td>
+			<td>
+				Subject2_mark:<input type="text" id="s2">
+			</td>
+			<td>
+				Subject3_mark:<input type="text" id="s3">
+
+			</td>
+		</tr>
+	</table>
+	<br>
+	<table>
+		<tr>
+			<td>
+				Subject4_mark:<input type="text" id="s4">
+			</td>
+			<td>
+				Subject5_mark:<input type="text" id="s5">
+			</td>
+			<td>
+				Subject6_mark:<input type="text" id="s6">
+
+			</td>
+		</tr>
+	</table>
+	<br><br>
+	<table>
+		<button onclick="result()">click to check result</button>
+	</table>
+	<br><br>
+	<table>
+		<tr>
+			<td>
+				Student_name:<input type="text" id="s">
+			</td>
+			<td>
+				Roll_no:<input type="text" id="n">
+			</td>
+		</tr>
+	</table>
+	<br><br>
+	<table>
+		<tr>
+			<td>
+				Subject1_mark:<input type="text" id="su1">
+			</td>
+			<td>
+				Subject2_mark:<input type="text" id="su2">
+			</td>
+			<td>
+				Subject3_mark:<input type="text" id="su3">
+
+			</td>
+		</tr>
+	</table>
+	<br>
+	<table>
+		<tr>
+			<td>
+				Subject4_mark:<input type="text" id="su4">
+			</td>
+			<td>
+				Subject5_mark:<input type="text" id="su5">
+			</td>
+			<td>
+				Subject6_mark:<input type="text" id="su6">
+
+			</td>
+		</tr>
+	</table>
+	<br><br>
+	<table>
+		<tr>
+			<td>
+				totle:<input type="text" id="t">
+			</td>
+			<td>
+				persentage:<input type="text" id="p">
+			</td>
+			<td>
+				Grade:<input type="text" id="g">
+			</td>
+		</tr>
+	</table>
+</center>
+		<script>
+			function result(){
+				let a=(document.getElementById('sn').value);
+				document.getElementById('s').value=a;
+				let b=Number(document.getElementById('rn').value);
+				document.getElementById('n').value=b;
+				let sub1 = Number(document.getElementById('s1').value);
+				document.getElementById('su1').value=sub1;
+				let sub2 = Number(document.getElementById('s2').value);
+				document.getElementById('su2').value=sub2;
+				let sub3 = Number(document.getElementById('s3').value);
+				document.getElementById('su3').value=sub3;
+				let sub4 = Number(document.getElementById('s4').value);
+				document.getElementById('su4').value=sub4;
+				let sub5 = Number(document.getElementById('s5').value);
+				document.getElementById('su5').value=sub5;
+				let sub6 = Number(document.getElementById('s6').value);
+				document.getElementById('su6').value=sub6;
+				let s = sub1+sub2+sub3+sub4+sub5+sub6;
+				document.getElementById('t').value=s;
+				let per = s/6;
+				document.getElementById('p').value=per;
+				let grad;
+				if(per>90){
+					grad = "A++";
+				}else if(per>80){
+					grad = "A";
+				}else if(per>70){
+					grad = "B";
+				}else if(per>60){
+					grad = "C";
+				}else if(per>40){
+					grad= "pass";
+				}else{
+					grad = "fail";
+				}
+				document.getElementById('g').value=grad;
+						
+			}
+		</script>
+	</body>
+</html>
